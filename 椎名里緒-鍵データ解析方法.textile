@@ -1,5 +1,5 @@
 【Version】
-SETUP.INIに書いてある
+SETUP.INI, RIO.INIに書いてある
 
 【EntryNameSize】
 Version < 2400：16
