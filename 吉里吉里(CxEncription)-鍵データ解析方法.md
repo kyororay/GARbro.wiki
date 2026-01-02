@@ -85,10 +85,15 @@ tmpファイルからControlBlockを自動生成してくれる
   
   
   
-  
-  
-  
-  
-  
-  
-  
+
+【参考】
+|  | Prolog | Even | Odd |
+| ---- | :--- | :--- | :--- |
+| 0 | B8 xx xx xx xx | F7 D0 | 51 89 D9 83 E1 0F D3 E8 59 |
+| 1 | 8B C7 | 48 | 51 89 D9 83 E1 0F D3 E0 59 |
+| 2 | BE xx xx xx xx 8B 86 xx 0x 00 00 | F7 D8 | 01 D8 |
+| 3 |  | 40 | F7 D8 01 D8 |
+| 4 |  | BE xx xx xx xx 25 FF 03 00 00 8B 04 86 | 0F AF C3 |
+| 5 |  | 53 89 C3 81 E3 AA AA AA AA 25 55 55 55 55 D1 EB D1 E0 09 D8 5B | 29 D8 |
+| 6 |  | 35 xx xx xx xx |  |
+| 7 |  | 05 xx xx xx xx or 2D xx xx xx xx |  |
